@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<presentation guid="D38FB4BC-E3F8-4DC5-A4EB-A08739B70440" version="0" availableOffline="1">
+	<info>
+		<title>Câu hỏi trắc nghiệm chương 4</title>
+		<description/>
+	</info>
+	<files index="id31" thumbnail="id68" totalSize="16249843">
+		<file id="id28">lms.js</file>
+		<file id="id29">data/goodbye.html</file>
+		<file id="id31">index.html</file>
+		<file id="id32">data/thmb1.png</file>
+		<file id="id33">data/quiz1.js</file>
+		<file id="id34">data/quiz1/audios/snd-2998-4593-836c-4851.mp3</file>
+		<file id="id35">data/quiz1/fonts/fnt0.woff</file>
+		<file id="id36">data/quiz1/fonts/fnt1.woff</file>
+		<file id="id37">data/quiz1/fonts/fnt2.woff</file>
+		<file id="id38">data/quiz1/fonts/fnt3.woff</file>
+		<file id="id39">data/quiz1/images/img-0cbf-3593-5c70-1a1a.jpg</file>
+		<file id="id40">data/quiz1/images/quiz_bg_0.png</file>
+		<file id="id41">data/video1.mp4</file>
+		<file id="id42">data/quizplayer.js</file>
+		<file id="id43">data/player.js</file>
+		<file id="id48">data/browsersupport.js</file>
+		<file id="id49">data/apple-touch-icon.png</file>
+		<file id="id50">data/favicon.ico</file>
+		<file id="id51">data/fnt0.woff</file>
+		<file id="id52">data/fnt1.woff</file>
+		<file id="id53">data/fnt2.woff</file>
+		<file id="id54">data/fnt3.woff</file>
+		<file id="id55">data/fnt4.woff</file>
+		<file id="id56">data/fnt5.woff</file>
+		<file id="id57">data/fnt6.woff</file>
+		<file id="id58">data/fnt7.woff</file>
+		<file id="id59">data/html5-unsupported.html</file>
+		<file id="id60">data/html5.png</file>
+		<file id="id61">data/img0.png</file>
+		<file id="id62">data/img1.png</file>
+		<file id="id63">data/img2.png</file>
+		<file id="id64">data/img3.png</file>
+		<file id="id65">data/img4.png</file>
+		<file id="id66">data/img5.png</file>
+		<file id="id67">data/img6.jpg</file>
+		<file id="id68">data/ismplayer/preview.png</file>
+	</files>
+</presentation>
